@@ -1,0 +1,1 @@
+export LD_LIBRARY_PATH=/home/fei/rez0125/Desktop/OSY/2/SOUCIN

@@ -1,0 +1,1 @@
+int osycalc(int a, int b);
